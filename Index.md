@@ -1,2 +1,2 @@
-- [API Reference](https://github.com/mleitao27/loggerz/wiki/Env)
-- [Env File](https://github.com/mleitao27/loggerz/wiki/Env)
+- [API Reference](https://github.com/mleitao27/loggerz/wiki/API-Reference)
+- [Env File](https://github.com/mleitao27/loggerz/wiki/Env-File)
