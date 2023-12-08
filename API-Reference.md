@@ -7,7 +7,7 @@
 
 #### Body Params
 
-username <span style="color: rgb(255, 0, 0)">REQUIRED</span>
+username <span style="backgroud-color: rgb(255, 0, 0)">REQUIRED</span>
 
 string
 
