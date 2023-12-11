@@ -4,12 +4,11 @@
 /api/v1/auth
 
 ### `POST` /token
+The endpoint creates a JWT token for the user
 
 #### Body Params
 
-username <span style="backgroud-color: rgb(255, 0, 0)">REQUIRED</span>
-
-string
+username - string - required
 
 User's name that should be used for authentication.
 
