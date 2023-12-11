@@ -25,4 +25,4 @@ Database name.
 Use in pagination to determine how many logs are displayed per page in case the value is not provided in the request.
 
 ### JWT_EXPIRATION
-Lifetime of the JWT token, defaults to 30min. Uses [vercel/ms](https://github.com/vercel/ms).
+Lifetime of the [JWT](https://github.com/auth0/node-jsonwebtoken) token, defaults to 30min. Uses [vercel/ms](https://github.com/vercel/ms).
