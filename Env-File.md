@@ -23,3 +23,6 @@ Database name.
 
 ### DEFAULT_LOGS_PER_PAGE
 Use in pagination to determine how many logs are displayed per page in case the value is not provided in the request.
+
+### JWT_EXPIRATION
+Lifetime of the JWT token, defaults to 30min. Uses [vercel/ms](https://github.com/vercel/ms).
