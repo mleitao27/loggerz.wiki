@@ -6,7 +6,7 @@
 ### `POST` /token
 The endpoint creates a JWT token for the user
 
-#### Body Params
+#### <u>Body Params</u>
 
 **username** [required]
 
