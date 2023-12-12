@@ -132,7 +132,7 @@ type: string
 The reference MongoDB _id should be passed as part of the request's URL so the next log can be retrieved.
 
 #### <u>Response</u>
-200 - The log next to the one matching the id will be sent in the response.
+200 - The log after the one matching the id will be sent in the response.
 
 Response example:
 ```
@@ -154,7 +154,7 @@ type: string
 The reference MongoDB _id should be passed as part of the request's URL so the previous log can be retrieved.
 
 #### <u>Response</u>
-200 - The log before to the one matching the id will be sent in the response.
+200 - The log before the one matching the id will be sent in the response.
 
 Response example:
 ```
@@ -166,5 +166,24 @@ Response example:
 404 - An empty response will be sent if there are no more logs before the one matching the id.
 
 ### `POST` /options
+The endpoint will return all the available options for a specific field of the documents found in the DB.
+
 #### <u>Body Params</u>
+**type** [required]
+
+type: string
+
+The type of options the user wants to retrieve should be specified in the requests body. This type should match a field in any document found in the DB.
+
 #### <u>Response</u>
+200 -  An array will be sent containing all the options found in the collection for the field type specified in the request.
+Response example:
+```
+[
+    option x,
+    option y,
+    option z
+]
+```
+
+404 - An empty response will be sent if no fields are found in any of the collection's entries that match the type.
