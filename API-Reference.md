@@ -58,9 +58,31 @@ Params example:
     component: ['component x', 'component y'],
     message: 'log message search',
 }
+```
 
 #### <u>Response</u>
-200 - The
+200 - The response will always be 200 and will contain an array of the logs matching the search. If no logs match the search params the array will be empty.
+
+Response example:
+```
+[
+    {
+        ... log object from DB
+    },
+    ...
+]
+```
+
+The response to this request will also contain 2 headers to assist navigation:
+
+**Has-Next-Page**
+
+This header will take the value of 0 if the user requested the last page of logs matching the search params and will take the value of 1 otherwise.
+
+**Total-Log-Count**
+
+This header will contain the log collection size.
+
 ### `POST` /
 #### <u>Body Params</u>
 #### <u>Response</u>
