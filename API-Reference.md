@@ -4,7 +4,7 @@
 /api/v1/auth
 
 ### `POST` /token
-The endpoint creates a JWT token for the user
+The endpoint creates a JWT token for the user to authenticate with the server.
 
 #### <u>Body Params</u>
 
@@ -14,7 +14,7 @@ type: String
 
 User's name that should be used for authentication. Used by JWT to create the authentication token.
 
-#### <u>Responses</u>
+#### <u>Response</u>
 200 - Received when the request was successful.
 
 Response example:
@@ -28,3 +28,26 @@ Response example:
 
 ## Logs
 /api/v1/logs
+
+### `GET` /
+The endpoint will get all the logs in the DB, paginated and filtered according to the query params sent.
+
+#### <u>Query Params</u>
+**page** [optional]
+type: int
+#### <u>Response</u>
+### `POST` /
+#### <u>Body Params</u>
+#### <u>Response</u>
+### `GET` /:id
+#### <u>Body Params</u>
+#### <u>Response</u>
+### `GET` /next/:id
+#### <u>Body Params</u>
+#### <u>Response</u>
+### `GET` /previous/:id
+#### <u>Body Params</u>
+#### <u>Response</u>
+### `POST` /options
+#### <u>Body Params</u>
+#### <u>Response</u>
