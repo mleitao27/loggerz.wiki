@@ -15,8 +15,6 @@ type: String
 User's name that should be used for authentication. Used by JWT to create the authentication token.
 
 #### <u>Responses</u>
-422 - Received when username is missing from the request. This error is accompanied by the following message: "Missing username in request body".
-
 200 - Received when the request was successful.
 
 Response example:
@@ -25,6 +23,8 @@ Response example:
     token:
 }
 ```
+
+422 - Received when username is missing from the request. This error is accompanied by the following message: "Missing username in request body".
 
 ## Logs
 /api/v1/logs
