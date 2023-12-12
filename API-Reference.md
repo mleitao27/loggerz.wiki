@@ -10,7 +10,7 @@ The endpoint creates a JWT token for the user to authenticate with the server.
 
 **username** [required]
 
-type: String
+type: string
 
 User's name that should be used for authentication. Used by JWT to create the authentication token.
 
@@ -35,7 +35,7 @@ The endpoint will get all the logs in the DB, paginated and filtered according t
 #### <u>Query Params</u>
 **page** [optional]
 
-type: int
+type: integer
 
 Number of the page that should be retrieved by the endpoint. Defaults to the first page.
 
@@ -84,17 +84,87 @@ This header will take the value of 0 if the user requested the last page of logs
 This header will contain the log collection size.
 
 ### `POST` /
+The endpoint adds a new log to the collection.
+
 #### <u>Body Params</u>
+The entire body of the request will be added as the new entry in the DB.
+
 #### <u>Response</u>
+200 - The response contains the newly added log.
+
+Response example:
+```
+{
+    ... log object from DB
+}
+```
+
 ### `GET` /:id
-#### <u>Body Params</u>
+This endpoint retrieves from the DB a single log matching the id passed in the URL.
+
+#### <u>Request Params</u>
+**id** [required]
+
+type: string
+
+The MongoDB _id should be passed as part of the request's URL.
+
 #### <u>Response</u>
+200 - The log matching the id will be sent in the response.
+
+Response example:
+```
+{
+    ... log object from DB
+}
+```
+
+404 - An empty response will be sent if no log in the collection matches the id.
+
 ### `GET` /next/:id
-#### <u>Body Params</u>
+This endpoint retrieves from the DB log that was added after the one that matches the id passed in the URL.
+
+#### <u>Request Params</u>
+**id** [required]
+
+type: string
+
+The reference MongoDB _id should be passed as part of the request's URL so the next log can be retrieved.
+
 #### <u>Response</u>
+200 - The log next to the one matching the id will be sent in the response.
+
+Response example:
+```
+{
+    ... log object from DB
+}
+```
+
+404 - An empty response will be sent if there are no more logs after the one matching the id.
+
 ### `GET` /previous/:id
-#### <u>Body Params</u>
+This endpoint retrieves from the DB log that was added before the one that matches the id passed in the URL.
+
+#### <u>Request Params</u>
+**id** [required]
+
+type: string
+
+The reference MongoDB _id should be passed as part of the request's URL so the previous log can be retrieved.
+
 #### <u>Response</u>
+200 - The log before to the one matching the id will be sent in the response.
+
+Response example:
+```
+{
+    ... log object from DB
+}
+```
+
+404 - An empty response will be sent if there are no more logs before the one matching the id.
+
 ### `POST` /options
 #### <u>Body Params</u>
 #### <u>Response</u>
